@@ -8,6 +8,7 @@ export default function Error({
 }: {
 	error: Error & { digest?: string };
 	reset: () => void;
+	// test
 }) {
 	return (
 		<div>
